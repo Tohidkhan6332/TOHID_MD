@@ -1,5 +1,5 @@
 
-#### MULTI DEVICE WHATSAPP BOT TOHID_Md | STILL MANY HIDDEN COMMANDS
+#### MULTI DEVICE WHATSAPP BOT TID_Md | STILL MANY HIDDEN COMMANDS
 
 <p align="center">  
   <a href="https://youtube.com/@tohidkhan_6332">
